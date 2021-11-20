@@ -14,7 +14,7 @@ La actualización en los datos de infraestructura visible, adiciona nueva inform
 
 ## 1.3 Scripts de creación de las tablas 
 
-(Agregar)
+El archivo **SQL** con la creación de las tablas se encuentra a continuación: [SQL](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/modelo.sql) 
 
 ### 2. Proceso ETL 
 

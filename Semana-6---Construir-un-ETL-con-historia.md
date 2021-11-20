@@ -4,6 +4,8 @@
 
 En la imagen adjunta se muestra el modelo multidimensional con manejo de historia en la dimensión aeropuertos que fue propuesto. 
 
+![Diagrama](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/modelo.jpeg?raw=true)
+
 
 #### Descripción del modelo propuesto 
 

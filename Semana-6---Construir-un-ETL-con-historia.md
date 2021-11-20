@@ -1,4 +1,4 @@
-### 1. Nueva versión del modelo multidimensional 
+### 1. Nueva versión del modelo multidimensional con historia
 
 ## 1.1 Modelo multidimensional propuesto
 
@@ -18,7 +18,7 @@ La actualización en los datos de infraestructura visible, adiciona nueva inform
 
 ### 2. Proceso ETL 
 
-#### Descripción y justificación del ETL 
+## 2.1 Descripción y justificación del ETL 
 
 
 

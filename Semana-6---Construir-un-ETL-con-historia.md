@@ -20,5 +20,5 @@ El archivo **SQL** con la creación de las tablas se encuentra a continuación: 
 
 ### 2.1 Descripción y justificación del ETL 
 
-
+Teniendo en cuenta la naturaleza de los datos 
 

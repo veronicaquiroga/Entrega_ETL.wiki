@@ -26,11 +26,11 @@ A pesar de que para el manejo de los datos en este caso no se vio necesario de u
 
 En el notebook adjunto se encuentran el ETL que manejamos para este proyecto, y la función creada. 
 
-### 2.2 Estadisticas sobre filas y columnas 
+### 2.2 Estadísticas sobre filas y columnas 
 
-En el notebook asociado se muestran las estadísticas sobre las dimensiones 
+En el notebook asociado se muestran las estadísticas creadas sobre la tabla de hechos, puesto que es la tabla que contiene la mayor cantidad de información. Estas estadísticas se pueden observar en el item "Ejecutamos lo construido", en el cual se llama la función ETL y con ella se imprimen algunas caracteristicas sobre las dimensiones como el tamaño de estas y las columnas que contienen.
 
-### 2.3 Codigo del ETL 
+### 2.3 Código del ETL 
 
 En el siguiente link se encuentra el notebook con el código de ETL creado. 
 

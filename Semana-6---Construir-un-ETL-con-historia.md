@@ -25,3 +25,13 @@ Para el proceso de ETL con historia, como se mencionó anteriormente, se decidi�
 A pesar de que para el manejo de los datos en este caso no se vio necesario de una función que analizara el cambio de cada atributo en una nueva versión (puesto que únicamente se encontraban cambios en 3 de ellos), esta función fue creada a manera de ejemplo de un proceso que podría ser necesario en otros casos para realizar un proceso de ETL con historia. Esta función permite actualizar una base de datos, realizando una comparación entre la base de datos antigua y los datos nuevos, en el proceso, la función crea una columna que tendrá valor de 0 si la fila es igual a la anterior, 1 si la llave natural ya existía y alguno de sus atributos cambió y -1 si la llave no existía previamente. Posterior a esto la función elimina los datos que se agregaron pero no tuvieron un cambio con respecto a la base de datos anterior, crea los registros nuevos si estos existen y actualiza los registros existentes. 
 
 En el notebook adjunto se encuentran el ETL que manejamos para este proyecto, y la función creada. 
+
+### 2.2 Estadisticas sobre filas y columnas 
+
+En el notebook asociado se muestran las estadísticas sobre las dimensiones 
+
+### 2.3 Codigo del ETL 
+
+En el siguiente link se encuentra el notebook con el código de ETL creado. 
+
+[ETL](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/ETL%20con%20Historia%20Final.ipynb)

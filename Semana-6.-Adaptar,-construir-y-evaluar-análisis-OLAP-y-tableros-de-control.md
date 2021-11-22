@@ -1,12 +1,28 @@
-### Entregable 1
+### Entregable 1. Nueva versión de los análisis realizados previamente del tableros de control, para que consuman los datos de la última versión de la base de datos creada.
 
 ## Parte 1 
+**Imágenes del tablero de control, indicando los cambios realizados**.
+
+A continuación, se muestra el principal cambio en el tablero de control que es el nuevo modelo datos que se carga en **PowerBI**.
+
+![Diagrama](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/modelo%20de%20datos.jpg?raw=true)
+
+Los datos de esta versión del tablero de control tienen el filtro de tomar los datos actuales.
 
 ## Parte 2
+**Publicación de los análisis para poder manipularlos y subir el código fuente asociado a los mismos**.
 
-### Entregable 2
+En el siguiente link se encuentra el tablero de control publicado. [Tablero de Control](https://app.powerbi.com/view?r=eyJrIjoiZjZhNjE2NDQtYWQyMC00OGYwLWJjMTUtYWQ4ZDgxZWI3YmZmIiwidCI6ImZhYmQwNDdjLWZmNDgtNDkyYS04YmJiLThmOThiOWZiOWNjYSIsImMiOjR9&pageName=ReportSection75fd06b54b77614d5d31)
+
+
+### Entregable 2. Nuevo análisis propuesto que incluya una de las dimensiones a la que le incluyó manejo de historia en sus atributos.
 
 ## Parte 1 
+**Publicación del nuevo análisis propuesto para poder interactuar con él.**
+
+En el siguiente link se encuentra el tablero de control publicado. [Tablero de Control](https://app.powerbi.com/view?r=eyJrIjoiMTkxNjNkZjQtZWNhYi00ODk3LTliZGUtYjhjNGQwNzFjNGNmIiwidCI6ImZhYmQwNDdjLWZmNDgtNDkyYS04YmJiLThmOThiOWZiOWNjYSIsImMiOjR9&pageName=ReportSection75fd06b54b77614d5d31)
+
+
 
 ## Parte 2
 

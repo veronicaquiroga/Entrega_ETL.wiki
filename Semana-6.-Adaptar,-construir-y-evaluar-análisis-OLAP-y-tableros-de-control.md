@@ -20,12 +20,18 @@ En el siguiente link se encuentra el tablero de control con historia publicado. 
 ## Parte 1 
 **Publicación del nuevo análisis propuesto para poder interactuar con él.**
 
-En el siguiente link se encuentra el tablero de control publicado. [Tablero de Control](https://app.powerbi.com/view?r=eyJrIjoiMTkxNjNkZjQtZWNhYi00ODk3LTliZGUtYjhjNGQwNzFjNGNmIiwidCI6ImZhYmQwNDdjLWZmNDgtNDkyYS04YmJiLThmOThiOWZiOWNjYSIsImMiOjR9&pageName=ReportSection75fd06b54b77614d5d31)
+En el siguiente link se encuentra el tablero de control con historia publicado. [Tablero de Control](https://app.powerbi.com/view?r=eyJrIjoiMTkxNjNkZjQtZWNhYi00ODk3LTliZGUtYjhjNGQwNzFjNGNmIiwidCI6ImZhYmQwNDdjLWZmNDgtNDkyYS04YmJiLThmOThiOWZiOWNjYSIsImMiOjR9&pageName=ReportSection75fd06b54b77614d5d31)
 
 ## Parte 2
 **Subir el código fuente asociado al nuevo análisis y registrarlo en el padlet "Resultados de análisis Grupo X" dispuesto para esta actividad.**
 
-El link con el trabajo hecho en PowerBI para un tablero de control con historia se presenta a continuación: [Código Fuente](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/ETL%20con%20Historia.pbix)
+El link con el trabajo hecho en PowerBI para un tablero de control con historia se presenta a continuación, la pestaña de **Aeropuertos** contiene el análisis con la dimensión que tiene historia: [Código Fuente](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/ETL%20con%20Historia.pbix)
 
 ## Parte 3
 **Describir las acciones y decisiones que puede tomar un rol particular de una organización, gracias al análisis propuesto y, los posibles beneficios que esto traería para la organización.**
+
+Como se tiene registro año a año de como han cambiado las características físicas de los aeropuertos, esto es ancho y largo de pista, y como también ha cambiado el número de vuelos de origen desde cada aeropuerto, es posible analizar como el cambio de estas características físicas impactan directamente en el número de vuelos de origen para cada aeropuerto y así, poder optimizar los vuelos, dependiendo de sus características físicas. 
+
+Otro punto que se puede estudiar es que si se tiene un aeropuerto de interés el cual se quiere aumentar sus características de ancho y largo de pista para obtener cierto número de vuelos, se puede comprar con otros aeropuertos y determinar cuando se debe modificar el aeropuerto para lograr ese número de vuelos. 
+
+

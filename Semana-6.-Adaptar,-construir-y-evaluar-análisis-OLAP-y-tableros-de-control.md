@@ -1,6 +1,6 @@
-## Entregable 1. Nueva versión de los análisis realizados previamente del tableros de control, para que consuman los datos de la última versión de la base de datos creada.
+# Entregable 1. Nueva versión de los análisis realizados previamente del tableros de control, para que consuman los datos de la última versión de la base de datos creada.
 
-### Parte 1 
+## Parte 1 
 **Imágenes del tablero de control, indicando los cambios realizados**.
 
 A continuación, se muestra el principal cambio en el tablero de control que es el nuevo modelo datos que se carga en **PowerBI**.
@@ -9,21 +9,23 @@ A continuación, se muestra el principal cambio en el tablero de control que es 
 
 Los datos de esta versión del tablero de control tienen el filtro de tomar los datos actuales.
 
-### Parte 2
+## Parte 2
 **Publicación de los análisis para poder manipularlos y subir el código fuente asociado a los mismos**.
 
-En el siguiente link se encuentra el tablero de control publicado. [Tablero de Control](https://app.powerbi.com/view?r=eyJrIjoiZjZhNjE2NDQtYWQyMC00OGYwLWJjMTUtYWQ4ZDgxZWI3YmZmIiwidCI6ImZhYmQwNDdjLWZmNDgtNDkyYS04YmJiLThmOThiOWZiOWNjYSIsImMiOjR9&pageName=ReportSection75fd06b54b77614d5d31)
+En el siguiente link se encuentra el tablero de control con historia publicado. [Tablero de Control con Historia ](https://app.powerbi.com/view?r=eyJrIjoiZjZhNjE2NDQtYWQyMC00OGYwLWJjMTUtYWQ4ZDgxZWI3YmZmIiwidCI6ImZhYmQwNDdjLWZmNDgtNDkyYS04YmJiLThmOThiOWZiOWNjYSIsImMiOjR9&pageName=ReportSection75fd06b54b77614d5d31)
 
 
-## Entregable 2. Nuevo análisis propuesto que incluya una de las dimensiones a la que le incluyó manejo de historia en sus atributos.
+# Entregable 2. Nuevo análisis propuesto que incluya una de las dimensiones a la que le incluyó manejo de historia en sus atributos.
 
-### Parte 1 
+## Parte 1 
 **Publicación del nuevo análisis propuesto para poder interactuar con él.**
 
 En el siguiente link se encuentra el tablero de control publicado. [Tablero de Control](https://app.powerbi.com/view?r=eyJrIjoiMTkxNjNkZjQtZWNhYi00ODk3LTliZGUtYjhjNGQwNzFjNGNmIiwidCI6ImZhYmQwNDdjLWZmNDgtNDkyYS04YmJiLThmOThiOWZiOWNjYSIsImMiOjR9&pageName=ReportSection75fd06b54b77614d5d31)
 
+## Parte 2
+**Subir el código fuente asociado al nuevo análisis y registrarlo en el padlet "Resultados de análisis Grupo X" dispuesto para esta actividad.**
 
+El link con el trabajo hecho en PowerBI para un tablero de control con historia se presenta a continuación: [Código Fuente](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/ETL%20con%20Historia.pbix)
 
-### Parte 2
-
-### Parte 3
+## Parte 3
+**Describir las acciones y decisiones que puede tomar un rol particular de una organización, gracias al análisis propuesto y, los posibles beneficios que esto traería para la organización.**

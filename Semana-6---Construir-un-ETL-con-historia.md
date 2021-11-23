@@ -2,14 +2,16 @@
 
 ### 1.1 Modelo multidimensional propuesto
 
-En la imagen adjunta se muestra el modelo multidimensional con manejo de historia en la dimensión aeropuertos que fue propuesto. 
+En la imagen adjunta se muestra el modelo multidimensional con manejo de historia en la dimensión aeropuertos que fue propuesto. Para manejar la historia de los datos de la dimensión Aeropuerto, se propone la forma **Tipo 2**. Está propuesta está basada en el hecho que se hace entrega de datos nuevos cada año para cada aeropuerto, por lo tanto solo al año los datos van cambiar por lo tanto  también su tamaño, por lo que añadir nuevas filas no va a significar un problema de rendimiento.
 
 ![Diagrama](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/modelo.jpeg?raw=true)
 
 
 ### 1.2 Descripción del modelo propuesto 
 
-La actualización en los datos de infraestructura visible, adiciona nueva información sobre la historia de los aeropuertos, por lo cual se tuvieron que realizar ajustes al modelo inicial propuesto. Se decidió dar un manejo de **tipo 2** a la historia de los aeropuertos, guardando las nuevas entradas para cada aeropuerto como nuevas filas, agregando 3 columnas, dos columnas de fecha para indicar inicio de la vigencia y el fin de la vigencia y una tercera en la que indica si el dato es el activo o no, de esta forma que permita conocer como estos han cambiado con los años. 
+Debido a la actualización en los datos de infraestructura visible, se modifica el modelo anteriormente propuesto aplicando la forma **Tipo 2**, con lo cual es necesario modificar la dimensión aeropuertos para guardar la historia de los cambios de esta dimensión. La dimensión HistoriaAeropuerto ahora contiene 3 columnas nuevas, dos columnas de fecha para indicar inicio de la vigencia y el fin de la vigencia y una tercera en la que indica si el dato es el activo o no. El dato se va considerar actual si la tiene el año más actual de todos los datos que se tienen. Con lo anterior se va asegurar de guardar los datos históricos y permite trabajar con los datos actuales. 
+
+El proceso de construcción de este modelo se presenta a continuación con el proceso de **ETL con Historia**, que tuvo como base el análisis anterior y los nuevos datos entregados.
 
 
 ### 1.3 Scripts de creación de las tablas 

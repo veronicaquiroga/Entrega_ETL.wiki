@@ -40,3 +40,22 @@ En el notebook asociado se muestran las estadísticas creadas sobre la tabla de 
 En el siguiente link se encuentra el notebook con el código de ETL creado. 
 
 [ETL](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/ETL%20con%20Historia%20Final.ipynb)
+
+## Evaluación de pares 
+
+Se realizó la evaluación al grupo #20. En el siguiente link se adjunta el análisis OLAP realizado por este grupo. 
+
+[OLAP](https://github.com/veronicaquiroga/Entrega_ETL/wiki/Semana-6---Construir-un-ETL-con-historia/_edit)
+
+1. Claridad de los análisis realizados (35 / 40 )
+Buen trabajo. Se baja un poco la calificación por que las graficas utilizadas al tener tanta información, se hacen dificiles de leer. No se ve la necesidad de incluir el mes en una tabla de lugares porque de esta forma empieza a haber un exceso de barras. 
+
+2. Relevancia de los actores beneficiados con los análisis (30 / 30) 
+Excelente. Los análisis propuestos evidencian los actores y se considera pertinente. 
+
+3.  Claridad y utilidad de las acciones o decisiones que pueden tomar esos actores con el análisis propuesto (30 / 30)
+Excelente. Los análisis propuestos evidencian las acciones que se pueden tomar y se considera pertinentes. 
+
+A continuación se adjunta la evidencia de la calificación realizada. 
+
+![calificacion](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/calificaci%C3%B3n.PNG)

@@ -30,8 +30,8 @@ El link con el trabajo hecho en PowerBI para un tablero de control con historia 
 ### Parte 3
 **Describir las acciones y decisiones que puede tomar un rol particular de una organización, gracias al análisis propuesto y, los posibles beneficios que esto traería para la organización.**
 
-Como se tiene registro año a año de como han cambiado las características físicas de los aeropuertos, esto es ancho y largo de pista, y como también ha cambiado el número de vuelos de origen desde cada aeropuerto, es posible analizar como el cambio de estas características físicas impactan directamente en el número de vuelos de origen para cada aeropuerto y así, poder optimizar los vuelos, dependiendo de sus características físicas. 
+Para la realización del nuevo análisis, se integró una nueva vista en el tablero de control que permitiera visualizar los cambios en la infraestructura de los aeropuertos y así poder analizar cómo estos cambios pueden influir en la cantidad de vuelos recibidos. Al tener un registro año a año de como han cambiado las características físicas de los aeropuertos, en ancho y largo de pista, y cómo también ha cambiado el número de vuelos de origen desde cada aeropuerto, es posible analizar como el cambio de estas características físicas impactan directamente en el número de vuelos de origen para cada aeropuerto y así, poder optimizar los vuelos, dependiendo de sus características físicas. 
 
-Otro punto que se puede estudiar es que si se tiene un aeropuerto de interés el cual se quiere aumentar sus características de ancho y largo de pista para obtener cierto número de vuelos, se puede comprar con otros aeropuertos y determinar cuando se debe modificar el aeropuerto para lograr ese número de vuelos. 
+Otro punto que se puede estudiar es que si se tiene un aeropuerto de interés el cual se quiere aumentar sus características de ancho y largo de pista para obtener cierto número de vuelos, se puede comparar con otros aeropuertos y determinar cuando se debe modificar el aeropuerto para lograr ese número de vuelos. 
 
 

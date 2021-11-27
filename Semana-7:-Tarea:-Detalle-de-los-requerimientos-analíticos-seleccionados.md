@@ -1,4 +1,6 @@
-# 1. Proponer dos requerimientos analíticos, utilizando la matriz de requerimientos de temas analíticos. En la documentación deben incluir adicionalmente, el rol del tomador de decisión, las decisiones o acciones que puede tomar este actor con la información brindada en el análisis implementado y los impactos/beneficios que imaginan puede traer el análisis para la organización o rol identificado.
+# 1. Proponer dos requerimientos analíticos, utilizando la matriz de requerimientos de temas analíticos. 
+
+**En la documentación deben incluir adicionalmente, el rol del tomador de decisión, las decisiones o acciones que puede tomar este actor con la información brindada en el análisis implementado y los impactos/beneficios que imaginan puede traer el análisis para la organización o rol identificado.**
 
 
 

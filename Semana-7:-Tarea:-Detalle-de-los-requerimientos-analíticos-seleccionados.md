@@ -15,6 +15,9 @@
 
 
 ## Parte 1
+- Proceso ETL. La coherencia con las fuentes de datos a incorporar 
 
+- La correctitud de la parte entregada en el notebook.
 
 ## Parte 2
+- La coherencia entre el mockup y el avance en el análisis. 

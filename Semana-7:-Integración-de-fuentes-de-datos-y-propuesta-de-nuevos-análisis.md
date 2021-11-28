@@ -1,11 +1,16 @@
 # 1. Resultado de la búsqueda y selección de nuevas fuentes de datos para enriquecer los análisis.
+A continuación se muestran las 3 fuentes de datos que se exploraron para integrarlas al trabajo previo del proyecto: 
 
 ## Fuente de datos 1 - OpenFlights - [Data](https://openflights.org/)
+**OpenFlights** es un repositorio de código abierto de datos de las rutas que tiene cada aeropuerto alrededor del todo el mundo. Esta fuente de datos tiene la información característica de las rutas que se cubren en cada aeropuerto, esto es la duración de la ruta y la distancia que cubre cada ruta y si es una ruta directa o debe hacer paradas. Esta información junto con el trabajo previo se puede hacer un análisis de como el cambio de las pistas de los aeropuertos tienen un efecto en el número de rutas diferentes y su alcance.  
 
 ## Fuente de datos 2 - Aerocivil - [Data](https://www.aerocivil.gov.co/atencion/estadisticas-de-las-actividades-aeronauticas/bases-de-datos)
+**Aerocivil** es el organismo estatal encargado del control y regulación de la aviación civil en la República de Colombia. Este organismo tiene a disipación libre el acceso de los datos de los vuelos por años, a diferencia de los datos entregados por **Infraestructura Visible**, se tiene información de vuelos internacionales. Esta información adicional puede completar los análisis anteriormente planteados.
 
 ## Fuente de datos 3 - DANE - [Data](https://www.dane.gov.co/39)
+El Departamento Administrativo Nacional de Estadística de Colombia **DANE**, provee los datos de los censo hecho en 2018 y particularmente la información de la población colombiana por departamento y municipio, adicionalmente se tiene las proyecciones que se estiman para los años 2019 en adelante. Esta información es útil para analizar el crecimiento de los aeropuertos en comparación con el crecimiento de la población donde está ubicado el aeropuerto. 
 
+Por aportar un valor de negocio más grande que las otras fuentes externas de información, se va a optar por añadir la base de datos del **DANE**.
 
 # 2. Resultado del perfilamiento realizado a las fuentes seleccionadas para ser cargadas en la base de datos y extender los análisis.
 

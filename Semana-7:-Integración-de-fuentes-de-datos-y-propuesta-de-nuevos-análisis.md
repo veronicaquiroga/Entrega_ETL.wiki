@@ -14,7 +14,9 @@ Por aportar un valor de negocio más grande que las otras fuentes externas de in
 
 # 2. Resultado del perfilamiento realizado a las fuentes seleccionadas para ser cargadas en la base de datos y extender los análisis.
 
+El perfilamiento de los datos externos se encuentra en el siguiente link, se presta en formato notebook:
 
+[notebook](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/Perfilamiento%20de%20Datos%20.ipynb)
 
 # 3. Diagrama y descripción del modelo multidimensional propuesto.
 

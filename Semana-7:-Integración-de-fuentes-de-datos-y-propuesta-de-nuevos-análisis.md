@@ -36,4 +36,4 @@ En la siguiente tabla se relacionan los análisis propuestos:
 
 ![tabla](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/documentacion_analisis.PNG)
 
-Estos análisis pueden ser de mucha utilidad para 
+Estos análisis pueden ser de mucha utilidad para el ministerio de transporte, ya que les permite conocer la población a la cual está llegando el aeropuerto, y el numero de vuelos que salen según la población que cubre. Con esto se puede definir si existen aeropuertos con mucha demanda, es decir un numero de vuelos muy elevado por cada mil habitantes, indicando que podría ser de utilidad ampliar las características físicas de este, de manera que permitiera un mayor número de vuelos.  

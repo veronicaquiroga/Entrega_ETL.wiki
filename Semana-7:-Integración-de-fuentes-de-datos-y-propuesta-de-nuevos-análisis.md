@@ -31,3 +31,9 @@ El perfilamiento de los datos externos se encuentra en el siguiente link, se pre
 
 
 # 6. Documento que incluya el formato sugerido diligenciado para dos nuevos análisis
+
+En la siguiente tabla se relacionan los análisis propuestos: 
+
+![tabla](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/documentacion_analisis.PNG)
+
+Estos análisis pueden ser de mucha utilidad para 

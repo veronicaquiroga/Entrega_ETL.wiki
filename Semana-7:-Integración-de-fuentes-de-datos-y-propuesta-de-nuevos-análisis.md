@@ -24,7 +24,11 @@ A continuación, se muestra el modelo de datos propuesto para esta fase del proy
 
 # 4. Diagrama y descripción del proceso de ETL propuesto.
 
+Se adjunta el diagrama del proceso realizado. 
 
+![etl](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/Diagrama%20de%20ETL.PNG)
+
+Se realizó el proceso de ETL agregando las fuentes adicionales seleccionadas (demografico y divipol) las cuales contienen la información de la población y la división política de Colombia 
 
 # 5. Ejemplos de las filas que tienen las dimensiones y tablas de hecho creadas
 Las tablas y dimensiones resultantes del ETL anterior, se muestra en el siguiente archivo **SQL**:

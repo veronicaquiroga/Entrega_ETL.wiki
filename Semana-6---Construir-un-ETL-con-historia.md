@@ -4,7 +4,7 @@
 
 En la imagen adjunta se muestra el modelo multidimensional con manejo de historia en la dimensión aeropuertos que fue propuesto. Para manejar la historia de los datos de la dimensión Aeropuerto, se propone la forma **Tipo 2**. Está propuesta está basada en el hecho que se hace entrega de datos nuevos cada año para cada aeropuerto, por lo tanto solo al año los datos van cambiar por lo tanto  también su tamaño, por lo que añadir nuevas filas no va a significar un problema de rendimiento.
 
-![Diagrama](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/modelo.jpeg?raw=true)
+![Diagrama](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/modelo_semana7.jfif?raw=true)
 
 
 ### 1.2 Descripción del modelo propuesto 

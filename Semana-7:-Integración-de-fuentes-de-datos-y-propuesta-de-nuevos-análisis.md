@@ -10,7 +10,7 @@ A continuación se muestran las 3 fuentes de datos que se exploraron para integr
 ## Fuente de datos 3 - DANE - [Data](https://www.dane.gov.co/39)
 El Departamento Administrativo Nacional de Estadística de Colombia **DANE**, provee los datos de los censo hecho en 2018 y particularmente la información de la población colombiana por departamento y municipio, adicionalmente se tiene las proyecciones que se estiman para los años 2019 en adelante. Esta información es útil para analizar el crecimiento de los aeropuertos en comparación con el crecimiento de la población donde está ubicado el aeropuerto. 
 
-Por aportar un valor de negocio más grande que las otras fuentes externas de información, se va a optar por añadir la base de datos del **DANE**.
+Por aportar un valor de negocio más grande que las otras fuentes externas de información, se va a optar por añadir la base de datos del **DANE**:
 
 # 2. Resultado del perfilamiento realizado a las fuentes seleccionadas para ser cargadas en la base de datos y extender los análisis.
 

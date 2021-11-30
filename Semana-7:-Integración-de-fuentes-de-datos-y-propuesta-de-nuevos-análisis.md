@@ -19,7 +19,8 @@ El perfilamiento de los datos externos se encuentra en el siguiente link, se pre
 [Notebook](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/Perfilamiento%20de%20Datos%20.ipynb)
 
 # 3. Diagrama y descripción del modelo multidimensional propuesto.
-![Diagrama](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/modelo.jpeg?raw=true)
+
+![Diagrama](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/modelo_semana7.jfif?raw=true)
 
 # 4. Diagrama y descripción del proceso de ETL propuesto.
 

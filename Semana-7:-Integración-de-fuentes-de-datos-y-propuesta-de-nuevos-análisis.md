@@ -28,7 +28,7 @@ El perfilamiento de los datos externos se encuentra en el siguiente link, se pre
 # 5. Ejemplos de las filas que tienen las dimensiones y tablas de hecho creadas
 
 
-
+[SQL](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/modelo_semana7.sql)
 
 # 6. Documento que incluya el formato sugerido diligenciado para dos nuevos análisis
 

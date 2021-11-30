@@ -19,7 +19,7 @@ El perfilamiento de los datos externos se encuentra en el siguiente link, se pre
 [Notebook](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/Perfilamiento%20de%20Datos%20.ipynb)
 
 # 3. Diagrama y descripción del modelo multidimensional propuesto.
-
+A continuación, se muestra el modelo de datos propuesto para esta fase del proyecto. Este modelo tiene en cuenta la historia de la dimensión Aeropuerto. Ahora para tener en cuenta la integración con una fuente externa, se crea la tabla de hechos **cobertura**, la cual contiene la información de cobertura junto con la de población de la fuente de externa y también se agregó la dimensión de **lugar**, la cual contiene información de los departamentos y los municipios.
 ![Diagrama](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/modelo_semana7.jfif?raw=true)
 
 # 4. Diagrama y descripción del proceso de ETL propuesto.

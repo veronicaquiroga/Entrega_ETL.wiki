@@ -1,6 +1,14 @@
 ## 1. Proponer dos requerimientos analíticos, utilizando la matriz de requerimientos de temas analíticos. 
 
-**En la documentación deben incluir adicionalmente, el rol del tomador de decisión, las decisiones o acciones que puede tomar este actor con la información brindada en el análisis implementado y los impactos/beneficios que imaginan puede traer el análisis para la organización o rol identificado.**
+En la siguiente tabla se relacionan los análisis propuestos: 
+
+![tabla](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/documentacion_analisis.PNG)
+
+Estos análisis pueden ser de mucha utilidad para el ministerio de transporte y alcaldías municipales, ya que les permite conocer la población a la cual está llegando el aeropuerto, y el numero de vuelos que salen según la población que cubre. Con esto se puede definir si existen aeropuertos con mucha demanda, es decir un numero de vuelos muy elevado por cada mil habitantes, indicando que podría ser de utilidad ampliar las características físicas de este, de manera que permitiera un mayor número de vuelos.  
+
+Adicionalmente se podrían tomar decisiones sobre la construcción de nuevos aeropuertos, en las zonas de alta población y donde el aeropuerto más cercano se encuentre a más 40km de distancia o cuente con un flujo muy alto de vuelos, superior al promedio.
+
+Esta información es de gran utilidad, puesto que permite evidenciar necesidades en el transporte aéreo del país.
 
 
 

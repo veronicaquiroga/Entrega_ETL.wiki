@@ -23,3 +23,6 @@ En esta imagen se muestra el mockup creado para realizar el análisis de la cobe
 
 Se realizó el proceso de ETL, integrando las nuevas fuentes de datos a utilizar (cobertura, demografia y divipol), sobre el cual se adjunta el Notebook también entregado en la tarea #1 de esta semana. 
 
+Se adjunta el notebook del ETL realizado.
+[ETL](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/ETL%20Final.ipynb)
+

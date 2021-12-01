@@ -10,22 +10,16 @@ Adicionalmente se podrían tomar decisiones sobre la construcción de nuevos aer
 
 Esta información es de gran utilidad, puesto que permite evidenciar necesidades en el transporte aéreo del país.
 
-
-
-
-
 ## 2. Mockups que representan los dos nuevos análisis que el grupo quiere proponer a la organización, que tienen mayor probabilidad en términos de factibilidad e impacto y su publicación en el sitio definido para esta actividad.
 
+En la siguiente imagen se observa el mockup creado para realizar el análisis sobre la cantidad de vuelos salientes según la población que cubre el aeropuerto de origen, se muestra una grafica de barras que tendrá la población que cubre el aeropuerto en cuestión y los vuelos salientes de este. 
 
+![mockup1](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/Mockup%20vuelos.PNG)
 
+En esta imagen se muestra el mockup creado para realizar el análisis de la cobertura del aeropuerto, mostrando la población de los municipios que cubre y las características físicas del aeropuerto, junto a un mapa que nos permite ubicar los municipios de cobertura de cada aeropuerto. 
 
+  
 ## 3. Avance en la implementación de los nuevos análisis propuestos en esta entrega: 
 
+Se realizó el proceso de ETL, integrando las nuevas fuentes de datos a utilizar (cobertura, demografia y divipol), sobre el cual se adjunta el Notebook también entregado en la tarea #1 de esta semana. 
 
-### Parte 1
-- Proceso ETL. La coherencia con las fuentes de datos a incorporar 
-
-- La correctitud de la parte entregada en el notebook.
-
-### Parte 2
-- La coherencia entre el mockup y el avance en el análisis. 

@@ -32,6 +32,8 @@ Se adjunta el diagrama del proceso realizado.
 
 Se realizó el proceso de ETL agregando las fuentes adicionales seleccionadas (demografico y divipol) las cuales contienen la información de la población y lo códigos divipol necesario para hacer la transformación de identificadores. En la base de datos demografica lo primero que se hizo fue filtrar los resultados para tener en cuenta únicamente los datos de interés para nuestro análisis (población hombres, población mujeres y población total). Posteriormente se cruzó con la base de datos Divipol para hacer la transformación desde códigos divipol hasta códigos de centros poblados. Se dividió la tabla resultante en la dimensión Lugar y la tabla de hechos Cobertura y se asignaron las llaves correspondientes (teniendo en cuenta el cruce con la dimensión aeropuertos). 
 
+Se adjunta el notebook del ETL realizado 
+[ETL](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/ETL%20Final.ipynb)
 
 # 5. Ejemplos de las filas que tienen las dimensiones y tablas de hecho creadas
 Las tablas y dimensiones resultantes del ETL anterior, se muestra en el siguiente archivo **SQL**:

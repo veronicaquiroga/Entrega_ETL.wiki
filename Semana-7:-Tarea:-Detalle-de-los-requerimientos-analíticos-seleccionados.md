@@ -18,6 +18,8 @@ En la siguiente imagen se observa el mockup creado para realizar el análisis so
 
 En esta imagen se muestra el mockup creado para realizar el análisis de la cobertura del aeropuerto, mostrando la población de los municipios que cubre y las características físicas del aeropuerto, junto a un mapa que nos permite ubicar los municipios de cobertura de cada aeropuerto. 
 
+![cobertura](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/Mockup%20cobertura.PNG)
+
 Se adjunta la evidencia de la publicación de los Mockups en el padlet. 
 
 ![padlet](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/padlet%20mockup.PNG)

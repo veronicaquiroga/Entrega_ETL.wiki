@@ -14,7 +14,7 @@ Esta información es de gran utilidad, puesto que permite evidenciar necesidades
 
 En la siguiente imagen se observa el mockup creado para realizar el análisis sobre la cantidad de vuelos salientes según la población que cubre el aeropuerto de origen, se muestra una grafica de barras que tendrá la población que cubre el aeropuerto en cuestión y los vuelos salientes de este. 
 
-![mockup1](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/Mockup%20vuelos.PNG)
+![mockup1](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/Mockup.jpg)
 
 En esta imagen se muestra el mockup creado para realizar el análisis de la cobertura del aeropuerto, mostrando la población de los municipios que cubre y las características físicas del aeropuerto, junto a un mapa que nos permite ubicar los municipios de cobertura de cada aeropuerto. 
 

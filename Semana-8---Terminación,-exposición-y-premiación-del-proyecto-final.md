@@ -13,13 +13,32 @@ Se incluye el tablero de Power Bi actualizado con los dos análisis que se reali
 
 ## Entregable3. Diagrama de arquitectura de componentes del proyecto y propuesta de metodología para realizar la última etapa del proyecto.
 
-Se adjunta el diagrama del ETL realizado 
 
-![etl](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/Diagrama%20de%20ETL.PNG)
+![arquitectura](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/Arquitectura.PNG)
 
-## Entregable4. Video de máximo 5 minutos para una junta directiva mostrando el uso de los análisis realizados, los actores beneficiados con los análisis y las acciones o decisiones que pueden tomar esos actores con los análisis.Publicación en el padlet respectivo.
+Se adjunta la imagen de la arquitectura de solución. La cual como se puede observar consta de un Stagging area, donde realizamos el proceso de ETL de las fuentes de datos, se crean las tablas que harán parte del modelo multidimensional, que posteriormente será cargado en el Data Warehouse en SQL, en el cual se almacenarán los datos para finalmente ser visualizados a través de análisis OLAP o tableros de control.  
+
+Para la última etapa del proyecto se propone incluir la información de vuelos internacionales para lograr un entendimiento global del numero de vuelos salientes y entrantes en los aeropuertos de Colombia, y así poder analizar como es el tráfico aéreo de forma completa. 
+
+## Entregable4 
+
+Se adjunta el link del Padlet donde se puede encontrar el video, junto a la imagen de evidencia de publicación. 
+
+[link padlet](https://uniandes.padlet.org/miadvirtualmde/tk6fqm9rfqrygqu7)
+
+El video se encuentra en el grupo C/Grupo 22
+
+![evidencia](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/Padlet_video.PNG)
 
 ## Entregable5. Evaluación del video de otro grupo y su publicación en el padlet respectivo. La evaluación debe incluir comentarios y calificación asociados a los siguientes criterios.
 
-(80%) Claridad de los análisis realizados, los actores beneficiados con los análisis y las acciones o decisiones que pueden tomar esos actores con los análisis.
-(20%) Lenguaje utilizado, calidad de las imágenes y del sonido
+Se realiza la evaluación
+- **Claridad de los análisis realizados, los actores beneficiados con los análisis y las acciones o decisiones que pueden tomar esos actores con los análisis. (80/80)** 
+La información está completa, se considera que los análisis realizados son claros y relevantes para el proyecto. 
+
+- **Lenguaje utilizado, calidad de las imágenes y del sonido. (20/20)**
+El lenguaje fue el adecuado y el video está en excelentes condiciones de audio y video. 
+
+Se adjunta imagen de la evaluación del grupo.  
+
+![calificaciom](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/Calificacion_semana8.PNG)

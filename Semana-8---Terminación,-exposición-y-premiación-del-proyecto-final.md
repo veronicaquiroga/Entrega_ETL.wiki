@@ -8,8 +8,7 @@ A continuación, se muestra el modelo de datos final utilizado para el desarroll
 
 Se incluye el tablero de Power Bi actualizado con los dos análisis que se realizaron en la semana anterior. Estos se pueden observar en la pagina de "Cobertura" y "Vuelos". Con estos tableros se pueden realizar análisis sobre la cobertura de los aeropuertos en relación con la población de los municipios que cubre, y la distancia promedio al aeropuerto más cercano. En el tablero de vuelos se pueden analizar la cantidad de vuelos salientes con respecto a la población que cubre. 
 
-[Tablero](https://github.com/veronicaquiroga/Entrega_ETL/blob/main/ETL%20Final.pbix)
-
+[Tablero](https://app.powerbi.com/view?r=eyJrIjoiYjVlYTViN2YtMDA4MS00ZDA1LTg1MjctODIxMWYxYTM1ZDY4IiwidCI6ImZhYmQwNDdjLWZmNDgtNDkyYS04YmJiLThmOThiOWZiOWNjYSIsImMiOjR9)
 
 ## Entregable3. Diagrama de arquitectura de componentes del proyecto y propuesta de metodología para realizar la última etapa del proyecto.
 
